@@ -187,6 +187,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <main class="flex-1">
 
+<!-- New Year Offer Strip -->
+      <section aria-label="New Year offer" class="relative overflow-hidden border-y border-primary/30 bg-[#171014]">
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/10"></div>
+        <div class="relative max-w-7xl mx-auto px-gutter-lg py-5">
+          <div class="flex flex-col gap-6 xl:flex-row xl:items-center xl:justify-between">
+            <div class="flex min-w-0 items-center gap-4">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary ring-1 ring-primary/30"><iconify-icon icon="lucide:gift" width="25" aria-hidden="true"></iconify-icon></span>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2"><span class="rounded-full bg-primary px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-wider text-white">New Year 2027</span><span class="font-label text-[11px] uppercase tracking-[0.18em] text-primary">A fresh start begins here</span></div>
+                <h2 class="mt-1 font-headline text-lg font-extrabold uppercase tracking-tight text-on-surface sm:text-xl">Start the year stronger with Titan</h2>
+                <p class="mt-1 text-sm text-on-surface-variant">Ask us about our New Year membership offers — limited-time celebration.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 lg:gap-6">
+              <div class="flex items-center gap-2" aria-label="Countdown to New Year">
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-days" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Days</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-hours" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Hours</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-minutes" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Min</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-seconds" class="block font-mono text-xl font-bold tabular-nums text-primary">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Sec</span></div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://api.whatsapp.com/send?phone=201553007202&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%81%D9%8A%20TITAN%20FITNESS." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-label text-label-sm font-bold uppercase text-white transition-colors hover:bg-primary-hover"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Explore offer</a>
+                <button id="share-new-year" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-strong px-4 py-3 font-label text-label-sm text-on-surface transition-colors hover:border-primary hover:text-primary"><iconify-icon icon="lucide:share-2" aria-hidden="true"></iconify-icon> Share offer</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="overflow-hidden border-t border-primary/15 bg-[#100d10] py-2"><div class="titan-offer-marquee flex w-max items-center gap-10 whitespace-nowrap font-label text-[11px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant"><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span><span class="text-primary">✦</span><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span></div></div>
+      </section>
+
       <!-- B. Hero Section -->
       <section id="home" class="relative isolate overflow-hidden bg-surface border-b border-outline">
         <div class="absolute inset-0">
@@ -226,35 +256,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </section>
 
-      <!-- New Year Offer Strip -->
-      <section aria-label="New Year offer" class="relative overflow-hidden border-y border-primary/30 bg-[#171014]">
-        <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/10"></div>
-        <div class="relative max-w-7xl mx-auto px-gutter-lg py-5">
-          <div class="flex flex-col gap-6 xl:flex-row xl:items-center xl:justify-between">
-            <div class="flex min-w-0 items-center gap-4">
-              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary ring-1 ring-primary/30"><iconify-icon icon="lucide:gift" width="25" aria-hidden="true"></iconify-icon></span>
-              <div class="min-w-0">
-                <div class="flex flex-wrap items-center gap-2"><span class="rounded-full bg-primary px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-wider text-white">New Year 2027</span><span class="font-label text-[11px] uppercase tracking-[0.18em] text-primary">A fresh start begins here</span></div>
-                <h2 class="mt-1 font-headline text-lg font-extrabold uppercase tracking-tight text-on-surface sm:text-xl">Start the year stronger with Titan</h2>
-                <p class="mt-1 text-sm text-on-surface-variant">Ask us about our New Year membership offers — limited-time celebration.</p>
-              </div>
-            </div>
-            <div class="flex flex-wrap items-center gap-4 lg:gap-6">
-              <div class="flex items-center gap-2" aria-label="Countdown to New Year">
-                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-days" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Days</span></div>
-                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-hours" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Hours</span></div>
-                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-minutes" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Min</span></div>
-                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-seconds" class="block font-mono text-xl font-bold tabular-nums text-primary">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Sec</span></div>
-              </div>
-              <div class="flex flex-wrap items-center gap-2">
-                <a href="https://api.whatsapp.com/send?phone=201553007202&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%81%D9%8A%20TITAN%20FITNESS." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-label text-label-sm font-bold uppercase text-white transition-colors hover:bg-primary-hover"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Explore offer</a>
-                <button id="share-new-year" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-strong px-4 py-3 font-label text-label-sm text-on-surface transition-colors hover:border-primary hover:text-primary"><iconify-icon icon="lucide:share-2" aria-hidden="true"></iconify-icon> Share offer</button>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="overflow-hidden border-t border-primary/15 bg-[#100d10] py-2"><div class="titan-offer-marquee flex w-max items-center gap-10 whitespace-nowrap font-label text-[11px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant"><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span><span class="text-primary">✦</span><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span></div></div>
-      </section>
+      
 
       <!-- C. Why Choose Titan -->
       <section aria-label="Why Choose Titan" class="max-w-7xl mx-auto px-gutter-lg mt-gutter-xl relative z-10">
