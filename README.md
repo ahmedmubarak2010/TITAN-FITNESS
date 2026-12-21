@@ -7,6 +7,7 @@ A static website concept for a fictional fitness club, built from the original G
 - `index.html` — desktop-first landing page (responsive layout).
 - `mobile.html` — dedicated mobile landing-page concept.
 - `assets/images/` — shared image assets used by both pages.
+- `assets/titan-favicon.svg` — custom Titan Fitness browser tab icon.
 - Iconify web component for interface icons.
 - OpenStreetMap embed showing the general Shebin El-Kom area (no exact gym pin).
 
