@@ -19,5 +19,9 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main\n          git add og-image.png
-          git diff --cached --quiet || (git commit -m "Generate Titan Fitness Open Graph image" && git push)
+          git add og-image.png
+          if ! git diff --cached --quiet; then
+            git commit -m "Generate Titan Fitness Open Graph image"
+            git pull --rebase origin main
+            git push origin main
+          fi
