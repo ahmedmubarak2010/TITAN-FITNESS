@@ -109,6 +109,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </style>
   <script src="https://code.iconify.design/iconify-icon/3.0.4/iconify-icon.min.js" defer></script>
   <style>iconify-icon { display: inline-block; vertical-align: middle; flex-shrink: 0; }</style>
+  <link rel="icon" type="image/svg+xml" href="assets/titan-favicon.svg">
+  <style>
+    /* Titan Fitness themed browser scrollbar */
+    html { scrollbar-color: #E50920 #151518; scrollbar-width: thin; }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #151518; }
+    ::-webkit-scrollbar-thumb { background: #E50920; border: 2px solid #151518; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #C00017; }
+  </style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
   <div class="min-h-screen flex flex-col bg-surface text-on-surface">
@@ -176,8 +185,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- B. Hero Section -->
       <section id="home" class="relative overflow-hidden bg-surface border-b border-outline">
         <div class="absolute inset-0">
-          <img src="assets/images/titan-01.jpg" alt="Titan Fitness athlete training with heavy dumbbell in dramatic dark gym" class="w-full h-full object-cover object-right opacity-85" data-stitch-original-src="a72aef9e029fdf02===../../images/hero_athlete.jpg">
-          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-transparent"></div>
+          <img src="assets/images/titan-01.jpg" alt="Titan Fitness athlete training with heavy dumbbell in dramatic dark gym" class="w-full h-full object-cover object-[center_18%] opacity-100" data-stitch-original-src="a72aef9e029fdf02===../../images/hero_athlete.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/70 to-transparent"></div>
         </div>
 
         <div class="relative max-w-7xl mx-auto px-gutter-lg py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center min-h-[560px]">
