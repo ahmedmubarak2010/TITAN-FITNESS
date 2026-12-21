@@ -796,6 +796,55 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   </div>
 
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll(
+        'nav[aria-label="Primary"] a[href^="#"], nav[aria-label="Mobile"] a[href^="#"]'
+      ));
+      var sections = links.map(function (link) {
+        return document.querySelector(link.getAttribute('href'));
+      }).filter(Boolean);
+
+      function setActive(id) {
+        links.forEach(function (link) {
+          var active = link.getAttribute('href') === '#' + id;
+          var isDesktop = link.closest('nav').getAttribute('aria-label') === 'Primary';
+          if (isDesktop) {
+            link.classList.toggle('border-b-2', active);
+            link.classList.toggle('border-primary', active);
+            link.classList.toggle('pb-gutter-xs', active);
+            link.classList.toggle('text-on-surface', active);
+            link.classList.toggle('text-on-surface-variant', !active);
+          } else {
+            link.classList.toggle('text-primary', active);
+            link.classList.toggle('text-on-surface', !active);
+          }
+          link.setAttribute('aria-current', active ? 'location' : 'false');
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          var visible = entries.filter(function (entry) {
+            return entry.isIntersecting;
+          }).sort(function (a, b) {
+            return b.intersectionRatio - a.intersectionRatio;
+          });
+          if (visible.length) setActive(visible[0].target.id);
+        }, { rootMargin: '-30% 0px -55% 0px', threshold: [0, 0.15, 0.35, 0.6] });
+        sections.forEach(function (section) { observer.observe(section); });
+      }
+
+      links.forEach(function (link) {
+        link.addEventListener('click', function () {
+          var id = link.getAttribute('href').slice(1);
+          setActive(id);
+        });
+      });
+    })();
+  </script>
+
   <script>
     (function () {
       var toggle = document.getElementById('mobile-menu-toggle');
