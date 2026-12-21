@@ -247,7 +247,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-seconds" class="block font-mono text-xl font-bold tabular-nums text-primary">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Sec</span></div>
               </div>
               <div class="flex flex-wrap items-center gap-2">
-                <a href="https://wa.me/201553007202?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%81%D9%8A%20TITAN%20FITNESS." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-label text-label-sm font-bold uppercase text-white transition-colors hover:bg-primary-hover"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Explore offer</a>
+                <a href="https://api.whatsapp.com/send?phone=201553007202&text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%81%D9%8A%20TITAN%20FITNESS." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-label text-label-sm font-bold uppercase text-white transition-colors hover:bg-primary-hover"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Explore offer</a>
                 <button id="share-new-year" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-strong px-4 py-3 font-label text-label-sm text-on-surface transition-colors hover:border-primary hover:text-primary"><iconify-icon icon="lucide:share-2" aria-hidden="true"></iconify-icon> Share offer</button>
               </div>
             </div>
@@ -953,11 +953,20 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       window.setInterval(tick, 1000);
       var share = document.getElementById('share-new-year');
       if (share) share.addEventListener('click', function () {
-        var shareData = { title: 'TITAN FITNESS — New Year 2027', text: 'Start the year stronger! Check out the New Year offers at TITAN FITNESS:', url: window.location.href };
+        var shareData = {
+          title: 'TITAN FITNESS — New Year 2027',
+          text: 'Start the year stronger! Check out the New Year offers at TITAN FITNESS:',
+          url: window.location.href
+        };
+        var whatsappShareUrl = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(shareData.text + ' ' + shareData.url);
         if (navigator.share) {
-          navigator.share(shareData).catch(function () {});
+          navigator.share(shareData).catch(function (error) {
+            if (!error || error.name !== 'AbortError') {
+              window.open(whatsappShareUrl, '_blank', 'noopener,noreferrer');
+            }
+          });
         } else {
-          window.open('https://wa.me/?text=' + encodeURIComponent(shareData.text + ' ' + shareData.url), '_blank', 'noopener');
+          window.open(whatsappShareUrl, '_blank', 'noopener,noreferrer');
         }
       });
     })();
