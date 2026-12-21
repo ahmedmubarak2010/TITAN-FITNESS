@@ -104,11 +104,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>
-    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+<style>
     [hidden] { display: none !important; }
   </style>
+  <script src="https://code.iconify.design/iconify-icon/3.0.4/iconify-icon.min.js" defer></script>
+  <style>iconify-icon { display: inline-block; vertical-align: middle; flex-shrink: 0; }</style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
   <div class="min-h-screen flex flex-col bg-surface text-on-surface">
@@ -133,7 +133,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <span data-design-text-token="label-sm">Join Now</span>
           </a>
           <button id="mobile-nav-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline" aria-controls="mobile-nav-drawer">
-            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+            <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:menu"></iconify-icon>
           </button>
         </div>
       </div>
@@ -176,12 +176,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
             <a href="#membership" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase">
               <span data-design-text-token="label-lg">JOIN NOW</span>
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:chevron-right"></iconify-icon>
             </a>
 
             <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-strong px-gutter-xl py-gutter-md font-label text-label-lg uppercase">
               <span data-design-text-token="label-lg">EXPLORE OUR GYM</span>
-              <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:play"></iconify-icon>
             </a>
           </div>
         </div>
@@ -191,28 +191,28 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section aria-label="Why Choose Titan" class="px-gutter-md">
         <div class="bg-surface-container border border-outline rounded-lg divide-y divide-outline">
           <article class="p-gutter-md flex items-center gap-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">fitness_center</span>
+            <iconify-icon class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true" icon="mdi:dumbbell"></iconify-icon>
             <div>
               <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Modern Equipment</h2>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Top-notch machines &amp; free weights</p>
             </div>
           </article>
           <article class="p-gutter-md flex items-center gap-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">sports</span>
+            <iconify-icon class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true" icon="mdi:medal"></iconify-icon>
             <div>
               <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Professional Trainers</h2>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Certified strength &amp; conditioning coaches</p>
             </div>
           </article>
           <article class="p-gutter-md flex items-center gap-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">monitoring</span>
+            <iconify-icon class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true" icon="lucide:chart-no-axes-combined"></iconify-icon>
             <div>
               <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Personalized Training</h2>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Programs tailored to your goals</p>
             </div>
           </article>
           <article class="p-gutter-md flex items-center gap-gutter-md">
-            <span class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true">groups</span>
+            <iconify-icon class="material-symbols-outlined text-headline-md text-primary shrink-0" aria-hidden="true" icon="lucide:users-round"></iconify-icon>
             <div>
               <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Supportive Community</h2>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Train harder alongside driven athletes</p>
@@ -234,7 +234,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </p>
         <a href="#services" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface text-on-surface border border-primary px-gutter-lg py-gutter-sm font-label text-label-lg">
           <span data-design-text-token="label-lg">Discover Our Story</span>
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+          <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:chevron-right"></iconify-icon>
         </a>
       </section>
 
@@ -253,7 +253,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-03.jpg" alt="Strength Training" class="w-full h-44 object-cover" data-stitch-original-src="d3af6eccb7db410f===../../images/class_strength.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">fitness_center</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="mdi:dumbbell"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Strength Training</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Olympic barbells, squat racks, and progressive strength programming.</p>
@@ -264,7 +264,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-04.jpg" alt="Cardio" class="w-full h-44 object-cover" data-stitch-original-src="50239f97f2baf5b7===../../images/class_cardio.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">favorite</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:heart"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cardio</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">High-output treadmills, rowers, and endurance conditioning.</p>
@@ -275,7 +275,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-05.jpg" alt="Functional Training" class="w-full h-44 object-cover" data-stitch-original-src="4c09e894be9bc04c===../../images/class_functional.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">bolt</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:zap"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Functional Training</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Turf circuits, kettlebells, and battle ropes for athletic power.</p>
@@ -286,7 +286,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-06.jpg" alt="Personal Training" class="w-full h-44 object-cover" data-stitch-original-src="59441707a5a137f4===../../images/class_personal.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">person</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:user-round"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Personal Training</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">1-on-1 coaching and custom nutrition accountability.</p>
@@ -297,7 +297,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-07.jpg" alt="Fitness Classes" class="w-full h-44 object-cover" data-stitch-original-src="4649a7cda4eb9c0a===../../images/class_fitness.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">local_fire_department</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:flame"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Fitness Classes</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Coach-led HIIT and group conditioning sessions.</p>
@@ -308,7 +308,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <img src="assets/images/titan-08.jpg" alt="Yoga and Stretching" class="w-full h-44 object-cover" data-stitch-original-src="bf73ab4fff11b782===../../images/class_yoga.jpg">
             <div class="p-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm">
-                <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">self_improvement</span>
+                <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:flower-2"></iconify-icon>
                 <h3 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Yoga &amp; Stretching</h3>
               </div>
               <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Guided mobility and joint recovery sessions.</p>
@@ -416,8 +416,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p data-design-text-token="title-md" class="font-mono text-title-md text-on-surface tabular-nums">EGP 800/mo</p>
             </header>
             <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface-variant">
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Full Gym Floor Access</span></li>
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Basic Trainer Orientation</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">Full Gym Floor Access</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">Basic Trainer Orientation</span></li>
             </ul>
             <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high border border-outline-strong text-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg">
               <span data-design-text-token="label-lg">Join Now</span>
@@ -432,8 +432,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p data-design-text-token="title-md" class="font-mono text-title-md text-on-surface tabular-nums">EGP 1,200/mo</p>
             </header>
             <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface">
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Unlimited Gym &amp; Group Classes</span></li>
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">2 Personal Training Sessions</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">Unlimited Gym &amp; Group Classes</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">2 Personal Training Sessions</span></li>
             </ul>
             <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg">
               <span data-design-text-token="label-lg">Join Now</span>
@@ -447,8 +447,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <p data-design-text-token="title-md" class="font-mono text-title-md text-on-surface tabular-nums">EGP 1,800/mo</p>
             </header>
             <ul class="flex flex-col gap-gutter-xs text-body-md text-on-surface-variant">
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">All Classes + Sauna Recovery</span></li>
-              <li class="flex items-center gap-gutter-sm"><span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span><span data-design-text-token="body-md">Dedicated Personal Coach</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">All Classes + Sauna Recovery</span></li>
+              <li class="flex items-center gap-gutter-sm"><iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:check"></iconify-icon><span data-design-text-token="body-md">Dedicated Personal Coach</span></li>
             </ul>
             <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high border border-outline-strong text-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg">
               <span data-design-text-token="label-lg">Join Now</span>
@@ -473,23 +473,56 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </section>
 
       <!-- J. Contact Section -->
-      <section id="contact" class="px-gutter-md flex flex-col gap-gutter-md">
+      
+      <!-- Titan Fitness Map -->
+      <section id="location-map" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-1 h-5 bg-primary rounded-full" aria-hidden="true"></span>
+            <p class="font-label text-label-lg italic text-on-surface">Find Your Way</p>
+          </div>
+          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-gutter-sm">
+            <div>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Explore the Area</h2>
+              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs">A general map view of Shebin El-Kom. No exact gym pin or address is marked.</p>
+            </div>
+            <a href="https://www.openstreetmap.org/#map=14/30.5586/31.0090" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm text-primary font-label text-label-lg hover:text-on-surface transition-colors">
+              <iconify-icon icon="lucide:map" aria-hidden="true"></iconify-icon>
+              Open full map
+              <iconify-icon icon="lucide:external-link" aria-hidden="true"></iconify-icon>
+            </a>
+          </div>
+          <div class="overflow-hidden rounded-lg border border-outline bg-surface-container shadow-lg">
+            <iframe
+              title="General map view of Shebin El-Kom"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=30.96%2C30.52%2C31.06%2C30.60&amp;layer=mapnik"
+              class="w-full h-[320px] md:h-[420px] border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p class="font-label text-label-sm text-on-surface-variant">Map data © OpenStreetMap contributors.</p>
+        </div>
+      </section>
+
+<section id="contact" class="px-gutter-md flex flex-col gap-gutter-md">
         <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile italic uppercase text-on-surface">Let&#39;s Get Started</h2>
         <a href="#contact" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg">
-          <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+          <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:message-circle"></iconify-icon>
           <span data-design-text-token="label-lg">Chat on WhatsApp</span>
         </a>
         <div class="bg-surface-container border border-outline rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">location_on</span>
+            <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:map-pin"></iconify-icon>
             <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Shebin El-Kom, Menoufia, Egypt</span>
           </div>
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">call</span>
+            <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:phone"></iconify-icon>
             <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">+20 100 000 0000</span>
           </div>
           <div class="flex items-center gap-gutter-sm">
-            <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">schedule</span>
+            <iconify-icon class="material-symbols-outlined text-primary text-title-md" aria-hidden="true" icon="lucide:clock"></iconify-icon>
             <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">Daily: 6:00 AM – 12:00 AM</span>
           </div>
         </div>
