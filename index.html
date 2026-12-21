@@ -1,0 +1,798 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Titan Fitness is a bold, modern gym website concept featuring training programs, coaches, schedules and membership plans.">
+  <meta name="theme-color" content="#0B0B0D">
+  <title>Titan Fitness — Stronger. Healthier. Happier.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="3409c9b9323f4cbd===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#0B0B0D',
+        'secondary-background': '#151518',
+        'accent-red': '#E50920',
+        'primary-text': '#F5F5F5',
+        'secondary-text': '#A1A1AA',
+        'borders': '#29292E',
+        'primary': '#E50920',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#C00017',
+        'primary-container': '#680007',
+        'on-primary-container': '#FFDAD6',
+        'surface': '#0B0B0D',
+        'surface-container': '#151518',
+        'surface-container-high': '#1E1E22',
+        'on-surface': '#F5F5F5',
+        'on-surface-variant': '#A1A1AA',
+        'outline': '#29292E',
+        'outline-strong': '#474649',
+        'success': '#22C55E',
+        'on-success': '#052E16',
+        'warning': '#F59E0B',
+        'on-warning': '#451A03',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '72px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Montserrat"', 'sans-serif'],
+        'headline': ['"Montserrat"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-md': ['44px', { lineHeight: '48px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '200ms',
+        'surface-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;1,700;1,800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-screen flex flex-col bg-surface text-on-surface">
+
+    <!-- A. Sticky Navigation -->
+    <header class="sticky top-0 z-50 bg-surface border-b border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Spartan Helmet + Wordmark -->
+        <a href="#home" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M32 6C21 6 14 14 14 25V39L22 54L27 46V35L20 31V24C20 18 25 14 32 14C39 14 44 18 44 24V31L37 35V46L42 54L50 39V25C50 14 43 6 32 6Z" fill="#F5F5F5"></path>
+            <path d="M32 2C24 2 18 5 14 10L20 14C23 10 27 8 32 8C37 8 41 10 44 14L50 10C46 5 40 2 32 2Z" fill="#E50920"></path>
+            <path d="M29 18H35V34L32 37L29 34V18Z" fill="#E50920"></path>
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-display text-title-lg italic uppercase tracking-tight text-on-surface">TITAN</span>
+            <span class="font-label text-label-sm uppercase tracking-widest text-on-primary-container">FITNESS</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#home" class="font-label text-label-lg text-on-surface border-b-2 border-primary pb-gutter-xs">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">About</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Services</a>
+          <a href="#trainers" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Trainers</a>
+          <a href="#schedule" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Schedule</a>
+          <a href="#membership" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Membership</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Contact</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary -->
+          <a href="#membership" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="label-lg">Join Now</span>
+          </a>
+
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container text-on-surface border border-outline transition-colors duration-state-change hover:border-primary" aria-controls="mobile-menu">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Collapsible Drawer -->
+      <div id="mobile-menu" hidden class="lg:hidden border-t border-outline bg-surface-container px-gutter-lg py-gutter-md">
+        <nav aria-label="Mobile" class="flex flex-col gap-gutter-sm">
+          <a href="#home" class="font-label text-label-lg text-primary py-gutter-xs">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface py-gutter-xs">About</a>
+          <a href="#services" class="font-label text-label-lg text-on-surface py-gutter-xs">Services</a>
+          <a href="#trainers" class="font-label text-label-lg text-on-surface py-gutter-xs">Trainers</a>
+          <a href="#schedule" class="font-label text-label-lg text-on-surface py-gutter-xs">Schedule</a>
+          <a href="#membership" class="font-label text-label-lg text-on-surface py-gutter-xs">Membership</a>
+          <a href="#contact" class="font-label text-label-lg text-on-surface py-gutter-xs">Contact</a>
+          <a href="#membership" class="mt-gutter-sm w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-sm font-label text-label-lg">
+            <span data-design-text-token="label-lg">Join Now</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. Hero Section -->
+      <section id="home" class="relative overflow-hidden bg-surface border-b border-outline">
+        <div class="absolute inset-0">
+          <img src="assets/images/titan-01.jpg" alt="Titan Fitness athlete training with heavy dumbbell in dramatic dark gym" class="w-full h-full object-cover object-right opacity-85" data-stitch-original-src="a72aef9e029fdf02===../../images/hero_athlete.jpg">
+          <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/90 to-transparent"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-gutter-lg py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center min-h-[560px]">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1 h-5 bg-primary rounded-full" aria-hidden="true"></span>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface">Stronger. Healthier. Happier.</p>
+            </div>
+
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg italic uppercase text-on-surface text-balance">
+              UNLEASH YOUR INNER <span class="text-primary">TITAN</span>
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty">
+              Your journey to strength, confidence, and a healthier lifestyle starts here. Train with competition-grade equipment and certified coaches in Shebin El-Kom.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-with-icon -->
+              <a href="#membership" data-component-data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg">JOIN NOW</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container text-on-surface border border-outline-strong px-gutter-xl py-gutter-md font-label text-label-lg uppercase transition-colors duration-state-change ease-state-change hover:border-primary hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+                <span data-design-text-token="label-lg">EXPLORE OUR GYM</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">play_arrow</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. Why Choose Titan -->
+      <section aria-label="Why Choose Titan" class="max-w-7xl mx-auto px-gutter-lg -mt-gutter-xl relative z-10">
+        <div class="bg-surface-container border border-outline rounded-lg grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-outline">
+          <!-- Feature 1 -->
+          <article data-component-data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-primary shrink-0" aria-hidden="true">fitness_center</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Modern Equipment</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Top-notch machines &amp; free weights</p>
+            </div>
+          </article>
+
+          <!-- Feature 2 -->
+          <article data-component-data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-primary shrink-0" aria-hidden="true">sports</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Professional Trainers</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Certified strength &amp; conditioning coaches</p>
+            </div>
+          </article>
+
+          <!-- Feature 3 -->
+          <article data-component-data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-primary shrink-0" aria-hidden="true">monitoring</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Personalized Training</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Programs tailored to your body &amp; goals</p>
+            </div>
+          </article>
+
+          <!-- Feature 4 -->
+          <article data-component-data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-lg flex items-center gap-gutter-md">
+            <span class="material-symbols-outlined text-headline-lg text-primary shrink-0" aria-hidden="true">groups</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Supportive Community</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Train harder alongside driven athletes</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- D. About Us -->
+      <section id="about" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6">
+            <img src="assets/images/titan-02.jpg" alt="Titan Fitness gym interior with dumbbell racks and modern training floor" class="w-full h-80 lg:h-96 object-cover rounded-lg border border-outline" data-stitch-original-src="5cac99d1ec8a8ab4===../../images/about_gym_interior.jpg">
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-6 h-0.5 bg-primary" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface">About Titan Fitness</span>
+            </div>
+
+            <h2 data-component-id="typography-headline" data-component-type="typography" data-component-variant="headline" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">
+              MORE THAN JUST A GYM
+            </h2>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty">
+              Located in the heart of Shebin El-Kom, Menoufia, Egypt, Titan Fitness is a modern fitness destination engineered for results. Whether your focus is building lean muscle, improving athletic conditioning, or establishing a healthier daily routine, our facility pairs elite equipment with relentless coaching.
+            </p>
+
+            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm py-gutter-sm">
+              <li class="flex items-center gap-gutter-sm text-body-md text-on-surface">
+                <span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">State-of-the-Art Equipment</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-on-surface">
+                <span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Certified Personal Trainers</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-on-surface">
+                <span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Clean &amp; Safe Environment</span>
+              </li>
+              <li class="flex items-center gap-gutter-sm text-body-md text-on-surface">
+                <span class="material-symbols-outlined text-primary text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md">Flexible Membership Plans</span>
+              </li>
+            </ul>
+
+            <div>
+              <a href="#services" data-component-id="button-secondary-accent" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface text-on-surface border border-primary px-gutter-xl py-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary">
+                <span data-design-text-token="label-lg">Discover Our Story</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chevron_right</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. Services & Classes -->
+      <section id="services" class="bg-surface-container border-y border-outline py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Our Classes &amp; Services</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Find Your Workout</h2>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <!-- 1. Strength Training -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-03.jpg" alt="Athlete performing barbell strength training" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="d3af6eccb7db410f===../../images/class_strength.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">fitness_center</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Strength Training</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Progressive overload programs with Olympic barbells, squat racks, and calibrated plates.</p>
+              </div>
+            </article>
+
+            <!-- 2. Cardio -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-04.jpg" alt="Runner sprinting on modern gym treadmill" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="50239f97f2baf5b7===../../images/class_cardio.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">favorite</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Cardio</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Endurance conditioning zones with curved treadmills, rowers, and assault bikes.</p>
+              </div>
+            </article>
+
+            <!-- 3. Functional Training -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-05.jpg" alt="Athlete performing battle rope functional workout" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="4c09e894be9bc04c===../../images/class_functional.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">bolt</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Functional Training</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Explosive turf circuits, sled pushes, kettlebells, and battle ropes for athletic power.</p>
+              </div>
+            </article>
+
+            <!-- 4. Personal Training -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-06.jpg" alt="Personal trainer guiding a client" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="59441707a5a137f4===../../images/class_personal.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">person</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Personal Training</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Dedicated 1-on-1 coaching, form refinement, and custom nutrition accountability.</p>
+              </div>
+            </article>
+
+            <!-- 5. Fitness Classes -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-07.jpg" alt="High-energy group fitness conditioning class" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="4649a7cda4eb9c0a===../../images/class_fitness.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">local_fire_department</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Fitness Classes</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Coach-led HIIT, metabolic conditioning, and core sessions built for every fitness level.</p>
+              </div>
+            </article>
+
+            <!-- 6. Yoga & Stretching -->
+            <article data-component-data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group relative rounded-lg overflow-hidden border border-outline bg-surface flex flex-col h-full transition-colors duration-card-hover hover:border-primary">
+              <div class="relative h-64 overflow-hidden">
+                <img src="assets/images/titan-08.jpg" alt="Athlete performing guided yoga and mobility stretching" class="w-full h-full object-cover transition-transform duration-surface-enter group-hover:scale-105" data-stitch-original-src="bf73ab4fff11b782===../../images/class_yoga.jpg">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/30 to-transparent"></div>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">self_improvement</span>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Yoga &amp; Stretching</h3>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Guided mobility, joint recovery, and breathwork to keep you lifting pain-free.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. Trainers -->
+      <section id="trainers" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Meet the Coaches</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Expert Trainers</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="rounded-full bg-surface-container border border-outline px-gutter-md py-gutter-xs font-label text-label-sm text-on-surface-variant">Demonstration Profiles</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-data-component-id="card-trainer" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-lg overflow-hidden flex flex-col h-full">
+            <img src="assets/images/titan-09.jpg" alt="Coach Kareem Hassan portrait" class="w-full h-72 object-cover object-top" data-stitch-original-src="f17b26f3da01b6da===../../images/trainer_kareem.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Kareem Hassan</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary-container">Head Strength Coach</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-gutter-xs">8+ years coaching powerlifting, hypertrophy, and competition prep with evidence-based programming.</p>
+            </div>
+          </article>
+
+          <article data-component-data-component-id="card-trainer" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-lg overflow-hidden flex flex-col h-full">
+            <img src="assets/images/titan-10.jpg" alt="Coach Nadia Mansour portrait" class="w-full h-72 object-cover object-top" data-stitch-original-src="47a7d5d6065d2465===../../images/trainer_nadia.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Nadia Mansour</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary-container">Conditioning &amp; Mobility Lead</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-gutter-xs">Specializes in athletic endurance, metabolic conditioning, and sustainable mobility routines.</p>
+            </div>
+          </article>
+
+          <article data-component-data-component-id="card-trainer" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline rounded-lg overflow-hidden flex flex-col h-full">
+            <img src="assets/images/titan-11.jpg" alt="Coach Omar El-Sayed portrait" class="w-full h-72 object-cover object-top" data-stitch-original-src="d1b3047385ef9e7d===../../images/trainer_omar.jpg">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Omar El-Sayed</h3>
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-primary-container">Functional Fitness Specialist</p>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant pt-gutter-xs">Leads high-intensity group circuits and functional strength transformation programs.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- G. Weekly Schedule -->
+      <section id="schedule" class="bg-surface border-y border-outline py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Weekly Timetable</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Weekly Workout Schedule</h2>
+          </div>
+
+          <!-- COMPONENT: table-standard -->
+          <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto bg-surface-container border border-outline rounded-md">
+            <table class="w-full text-left border-collapse min-w-[600px]">
+              <thead>
+                <tr class="border-b border-outline bg-surface-container-high">
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Day</span></th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Class</span></th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Time</span></th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-sm uppercase text-on-surface-variant"><span data-design-text-token="label-sm">Trainer</span></th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline">
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Saturday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Strength &amp; Hypertrophy</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">06:00 PM – 07:00 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Kareem Hassan</span></td>
+                </tr>
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Sunday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">HIIT &amp; Cardio Burn</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">07:00 PM – 08:00 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Nadia Mansour</span></td>
+                </tr>
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Monday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Functional Conditioning</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">07:30 PM – 08:30 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Omar El-Sayed</span></td>
+                </tr>
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Tuesday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Olympic Lifting Foundations</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">06:30 PM – 07:30 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Kareem Hassan</span></td>
+                </tr>
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Wednesday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Mobility, Yoga &amp; Recovery</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">08:00 PM – 09:00 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Nadia Mansour</span></td>
+                </tr>
+                <tr class="transition-colors duration-state-change hover:bg-surface-container">
+                  <td class="px-gutter-lg py-gutter-md font-label text-label-lg text-on-surface"><span data-design-text-token="label-lg">Thursday</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface"><span data-design-text-token="body-md">Titan Turf Team Challenge</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-md text-on-surface-variant tabular-nums"><span data-design-text-token="mono-md">07:00 PM – 08:30 PM</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface-variant"><span data-design-text-token="body-md">Omar El-Sayed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. Membership Plans -->
+      <section id="membership" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Membership Plans</span>
+            </div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Choose Your Plan</h2>
+          </div>
+          <span data-design-text-token="label-sm" class="rounded-full bg-surface-container border border-outline px-gutter-md py-gutter-xs font-label text-label-sm text-on-surface-variant">Demo Pricing (EGP)</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Basic Plan -->
+          <article data-component-data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Basic Plan</h3>
+                <p data-design-text-token="headline-md" class="font-mono text-headline-md text-on-surface tabular-nums">EGP 800 <span class="text-body-md text-on-surface-variant">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Full Gym Floor Access</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Basic Trainer Orientation</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Locker Room &amp; Showers</span>
+                </li>
+              </ul>
+            </div>
+            <footer>
+              <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high border border-outline-strong text-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change hover:border-primary">
+                <span data-design-text-token="label-lg">Join Now</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Premium Plan (Most Popular) -->
+          <article data-component-id="card-action-featured" data-component-type="card" data-component-variant="action" class="relative bg-surface-container border border-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full shadow-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" data-design-text-token="label-sm" class="self-start rounded-full bg-primary/10 border border-primary text-on-primary-container px-gutter-md py-gutter-xs font-label text-label-sm uppercase">Most Popular</span>
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Premium Plan</h3>
+                <p data-design-text-token="headline-md" class="font-mono text-headline-md text-on-surface tabular-nums">EGP 1,200 <span class="text-body-md text-on-surface-variant">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Unlimited Gym Floor Access</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">All Weekly Group Classes</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">2 Personal Training Sessions</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">InBody Assessment &amp; Plan</span>
+                </li>
+              </ul>
+            </div>
+            <footer>
+              <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change hover:bg-primary-hover">
+                <span data-design-text-token="label-lg">Join Now</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Elite Plan -->
+          <article data-component-data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg h-full">
+            <div class="flex flex-col gap-gutter-md">
+              <header class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Elite Plan</h3>
+                <p data-design-text-token="headline-md" class="font-mono text-headline-md text-on-surface tabular-nums">EGP 1,800 <span class="text-body-md text-on-surface-variant">/ month</span></p>
+              </header>
+              <ul class="flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Everything in Premium Plan</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Dedicated Personal Coach</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Sauna &amp; Recovery Lounge</span>
+                </li>
+                <li class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-primary text-title-md" aria-hidden="true">check</span>
+                  <span data-design-text-token="body-md">Custom Nutrition Coaching</span>
+                </li>
+              </ul>
+            </div>
+            <footer>
+              <a href="#contact" class="w-full inline-flex items-center justify-center rounded-full bg-surface-container-high border border-outline-strong text-on-surface px-gutter-lg py-gutter-sm font-label text-label-lg transition-colors duration-state-change hover:border-primary">
+                <span data-design-text-token="label-lg">Join Now</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- I. Testimonials -->
+      <section aria-label="Member Testimonials" class="bg-surface-container border-y border-outline py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Member Stories</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Real Results</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="rounded-full bg-surface border border-outline px-gutter-md py-gutter-xs font-label text-label-sm text-on-surface-variant">Demo Reviews</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+            <blockquote class="bg-surface border border-outline rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">&#34;The atmosphere at Titan Fitness pushes you to show up every day. Clean machines, serious weights, and coaches who actually track your progress.&#34;</p>
+              <footer class="flex items-center justify-between border-t border-outline pt-gutter-md">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Youssef Tarek</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">Premium Member</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-surface border border-outline rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">&#34;I joined for the group conditioning classes and stayed for the community. Coach Nadia helped me build real stamina in three months.&#34;</p>
+              <footer class="flex items-center justify-between border-t border-outline pt-gutter-md">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Salma Adel</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">Elite Member</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="bg-surface border border-outline rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">&#34;Best gym in Shebin El-Kom by far. Open late until midnight, zero clutter, and everything feels built for people who love training.&#34;</p>
+              <footer class="flex items-center justify-between border-t border-outline pt-gutter-md">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Mostafa Nabil</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-primary-container">Basic Member</span>
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. Contact Section -->
+      <section id="contact" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-stretch">
+          <div class="lg:col-span-5 flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg italic text-on-surface-variant">Contact Us</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Let&#39;s Get Started</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Have any questions about memberships or personal coaching? Reach out directly on WhatsApp or visit us in Shebin El-Kom.</p>
+
+              <a href="#contact" data-component-data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="self-start inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg transition-colors duration-state-change hover:bg-primary-hover">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+              </a>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md border-t border-outline pt-gutter-lg">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">location_on</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Shebin El-Kom, Menoufia, Egypt</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">call</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">+20 100 000 0000</span>
+              </div>
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">schedule</span>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface-variant tabular-nums">Daily: 6:00 AM – 12:00 AM</span>
+              </div>
+
+              <div class="flex items-center gap-gutter-sm pt-gutter-xs">
+                <a href="#contact" aria-label="Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container border border-outline text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_camera</span>
+                </a>
+                <a href="#contact" aria-label="YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container border border-outline text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">smart_display</span>
+                </a>
+                <a href="#contact" aria-label="Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container border border-outline text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google Maps Dark Placeholder -->
+          <div class="lg:col-span-7 bg-surface-container border border-outline rounded-lg p-gutter-xl flex flex-col items-center justify-center gap-gutter-md min-h-[320px] text-center">
+            <div class="h-14 w-14 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-lg" aria-hidden="true">map</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Titan Fitness — Shebin El-Kom</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Interactive Google Maps Embed Placeholder · Menoufia, Egypt</p>
+            </div>
+            <a href="#contact" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-high border border-outline-strong px-gutter-lg py-gutter-xs font-label text-label-sm text-on-surface hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">directions</span>
+              <span data-design-text-token="label-sm">Get Directions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- K. Footer -->
+    <footer class="bg-surface-container border-t border-outline">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-xl flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm">
+          <svg width="28" height="28" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M32 6C21 6 14 14 14 25V39L22 54L27 46V35L20 31V24C20 18 25 14 32 14C39 14 44 18 44 24V31L37 35V46L42 54L50 39V25C50 14 43 6 32 6Z" fill="#F5F5F5"></path>
+            <path d="M32 2C24 2 18 5 14 10L20 14C23 10 27 8 32 8C37 8 41 10 44 14L50 10C46 5 40 2 32 2Z" fill="#E50920"></path>
+          </svg>
+          <span class="font-display text-title-md italic uppercase text-on-surface">TITAN <span class="text-on-primary-container">FITNESS</span></span>
+        </a>
+
+        <nav aria-label="Footer" class="flex flex-wrap items-center justify-center gap-gutter-lg">
+          <a href="#about" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">About</a>
+          <a href="#services" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Services</a>
+          <a href="#trainers" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Trainers</a>
+          <a href="#schedule" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Schedule</a>
+          <a href="#membership" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Membership</a>
+          <a href="#contact" class="font-label text-label-sm text-on-surface-variant hover:text-on-surface">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">© 2026 Titan Fitness.</p>
+          <span class="w-px h-4 bg-primary" aria-hidden="true"></span>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm italic text-on-surface">Train Harder. Live <span class="text-on-primary-container">Better.</span></p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (!toggle || !menu) return;
+
+      function setMenuOpen(open) {
+        menu.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+      }
+
+      toggle.addEventListener('click', function () {
+        setMenuOpen(menu.hidden);
+      });
+
+      menu.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          setMenuOpen(false);
+        });
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !menu.hidden) {
+          setMenuOpen(false);
+          toggle.focus();
+        }
+      });
+    })();
+  </script>
+
+
+</body></html>
