@@ -118,6 +118,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     ::-webkit-scrollbar-thumb { background: #E50920; border: 2px solid #151518; border-radius: 999px; }
     ::-webkit-scrollbar-thumb:hover { background: #C00017; }
   </style>
+<style>
+    @keyframes titan-offer-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+    .titan-offer-marquee { animation: titan-offer-scroll 32s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .titan-offer-marquee { animation: none; } }
+  </style>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
   <div class="min-h-screen flex flex-col bg-surface text-on-surface">
@@ -219,6 +224,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
           </div>
         </div>
+      </section>
+
+      <!-- New Year Offer Strip -->
+      <section aria-label="New Year offer" class="relative overflow-hidden border-y border-primary/30 bg-[#171014]">
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/10"></div>
+        <div class="relative max-w-7xl mx-auto px-gutter-lg py-5">
+          <div class="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+            <div class="flex min-w-0 items-center gap-4">
+              <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary ring-1 ring-primary/30"><iconify-icon icon="lucide:gift" width="25" aria-hidden="true"></iconify-icon></span>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2"><span class="rounded-full bg-primary px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-wider text-white">New Year 2027</span><span class="font-label text-[11px] uppercase tracking-[0.18em] text-primary">A fresh start begins here</span></div>
+                <h2 class="mt-1 font-headline text-lg font-extrabold uppercase tracking-tight text-on-surface sm:text-xl">Start the year stronger with Titan</h2>
+                <p class="mt-1 text-sm text-on-surface-variant">Ask us about our New Year membership offers — limited-time celebration.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 lg:gap-6">
+              <div class="flex items-center gap-2" aria-label="Countdown to New Year">
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-days" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Days</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-hours" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Hours</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-minutes" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Min</span></div>
+                <div class="min-w-[48px] rounded-md border border-outline bg-surface px-2 py-2 text-center"><span id="ny-seconds" class="block font-mono text-xl font-bold tabular-nums text-primary">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Sec</span></div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <a href="https://wa.me/201553007202?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%B9%D8%B1%D9%88%D8%B6%20%D8%B1%D8%A3%D8%B3%20%D8%A7%D9%84%D8%B3%D9%86%D8%A9%20%D9%81%D9%8A%20TITAN%20FITNESS." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 font-label text-label-sm font-bold uppercase text-white transition-colors hover:bg-primary-hover"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Explore offer</a>
+                <button id="share-new-year" type="button" class="inline-flex items-center justify-center gap-2 rounded-full border border-outline-strong px-4 py-3 font-label text-label-sm text-on-surface transition-colors hover:border-primary hover:text-primary"><iconify-icon icon="lucide:share-2" aria-hidden="true"></iconify-icon> Share offer</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="overflow-hidden border-t border-primary/15 bg-[#100d10] py-2"><div class="titan-offer-marquee flex w-max items-center gap-10 whitespace-nowrap font-label text-[11px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant"><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span><span class="text-primary">✦</span><span>NEW YEAR • NEW GOALS • NEW STRENGTH</span><span class="text-primary">✦</span><span>2027 STARTS STRONG AT TITAN FITNESS</span><span class="text-primary">✦</span><span>ASK ABOUT OUR NEW YEAR OFFERS</span></div></div>
       </section>
 
       <!-- C. Why Choose Titan -->
@@ -901,6 +936,37 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   </script>
 
 
+
+<script>
+    (function () {
+      var target = new Date('2027-01-01T00:00:00');
+      var ids = { days: document.getElementById('ny-days'), hours: document.getElementById('ny-hours'), minutes: document.getElementById('ny-minutes'), seconds: document.getElementById('ny-seconds') };
+      if (!ids.days || !ids.hours || !ids.minutes || !ids.seconds) return;
+      function tick() {
+        var remaining = Math.max(0, target.getTime() - Date.now());
+        var total = Math.floor(remaining / 1000);
+        ids.days.textContent = String(Math.floor(total / 86400)).padStart(2, '0');
+        ids.hours.textContent = String(Math.floor((total % 86400) / 3600)).padStart(2, '0');
+        ids.minutes.textContent = String(Math.floor((total % 3600) / 60)).padStart(2, '0');
+        ids.seconds.textContent = String(total % 60).padStart(2, '0');
+        if (remaining === 0) {
+          var heading = document.querySelector('[aria-label="New Year offer"] h2');
+          if (heading) heading.textContent = 'Happy New Year 2027!';
+        }
+      }
+      tick();
+      window.setInterval(tick, 1000);
+      var share = document.getElementById('share-new-year');
+      if (share) share.addEventListener('click', function () {
+        var shareData = { title: 'TITAN FITNESS — New Year 2027', text: 'Start the year stronger! Check out the New Year offers at TITAN FITNESS:', url: window.location.href };
+        if (navigator.share) {
+          navigator.share(shareData).catch(function () {});
+        } else {
+          window.open('https://wa.me/?text=' + encodeURIComponent(shareData.text + ' ' + shareData.url), '_blank', 'noopener');
+        }
+      });
+    })();
+  </script>
 
   <!-- Floating WhatsApp contact button -->
   <a href="https://wa.me/201553007202?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D8%AC%D8%A6%D8%AA%20%D9%85%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20TITAN%20FITNESS%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85%20%D9%88%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83." target="_blank" rel="noopener noreferrer" class="fixed bottom-5 right-5 z-[60] flex h-14 w-14 items-center justify-center rounded-full bg-[#25D366] text-white shadow-xl ring-4 ring-white/10 transition-transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-[#25D366]/40" aria-label="Chat with TITAN FITNESS on WhatsApp" title="Chat on WhatsApp">
