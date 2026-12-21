@@ -164,12 +164,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </nav>
     </header>
 
-    <main class="flex-1 flex flex-col gap-section-sm pb-section-sm">
+    <main class="flex-1 flex flex-col gap-gutter-xl pb-gutter-xl">
 
 <!-- New Year Offer Strip -->
       <section aria-label="New Year offer" class="relative overflow-hidden border-y border-primary/30 bg-[#171014]">
         <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-primary/10"></div>
-        <div class="relative flex flex-col gap-4 px-gutter-md py-5">
+        <div class="relative flex flex-col gap-3 px-gutter-md py-4">
           <div class="flex items-start gap-3"><span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary ring-1 ring-primary/30"><iconify-icon icon="lucide:gift" width="23" aria-hidden="true"></iconify-icon></span><div class="min-w-0"><span class="inline-flex rounded-full bg-primary px-2.5 py-1 font-label text-[10px] font-bold uppercase tracking-wider text-white">New Year 2027</span><h2 class="mt-2 font-headline text-lg font-extrabold uppercase leading-tight text-on-surface">Start the year stronger with Titan</h2><p class="mt-1 text-sm leading-6 text-on-surface-variant">Ask us about our New Year membership offers — limited-time celebration.</p></div></div>
           <div class="flex items-center justify-center gap-2">
             <div class="min-w-0 flex-1 rounded-md border border-outline bg-surface px-1 py-2 text-center"><span id="ny-days" class="block font-mono text-xl font-bold tabular-nums text-on-surface">--</span><span class="text-[9px] uppercase tracking-wider text-on-surface-variant">Days</span></div>
@@ -192,7 +192,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
         </div>
 
-        <div class="px-gutter-md pt-gutter-lg pb-gutter-xl relative z-10 flex flex-col gap-gutter-md">
+        <div class="px-gutter-md pt-gutter-md pb-gutter-lg relative z-10 flex flex-col gap-gutter-sm">
           <div class="flex items-center gap-gutter-sm">
             <span class="w-1 h-4 bg-primary rounded-full" aria-hidden="true"></span>
             <p data-design-text-token="label-sm" class="font-label text-label-sm italic text-on-surface">Stronger. Healthier. Happier.</p>
@@ -206,7 +206,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             Your journey to strength, confidence, and a healthier lifestyle starts here in Cairo.
           </p>
 
-          <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+          <div class="flex flex-col gap-2 pt-0">
             <a href="#membership" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-gutter-md font-label text-label-lg uppercase">
               <span data-design-text-token="label-lg">JOIN NOW</span>
               <iconify-icon class="material-symbols-outlined text-title-md" aria-hidden="true" icon="lucide:chevron-right"></iconify-icon>
@@ -555,8 +555,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     <!-- K. Footer -->
     <footer class="relative overflow-hidden border-t border-outline bg-[#101013]">
       <div class="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-primary to-transparent"></div>
-      <div class="max-w-7xl mx-auto px-gutter-lg pt-12 pb-6">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-16">
+      <div class="max-w-7xl mx-auto px-gutter-md pt-8 pb-5">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-16">
           <div class="flex flex-col items-start gap-gutter-md">
             <a href="#home" class="inline-flex items-center gap-gutter-sm rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label="Titan Fitness home">
               <svg width="38" height="38" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           </div>
         </div>
 
-        <div class="mt-10 flex flex-col gap-4 border-t border-outline pt-5 sm:flex-row sm:items-center sm:justify-between">
+        <div class="mt-8 flex flex-col gap-3 border-t border-outline pt-4 sm:flex-row sm:items-center sm:justify-between">
           <p class="font-label text-label-sm text-on-surface-variant">© 2026 TITAN FITNESS. All rights reserved.</p>
           <div class="flex items-center gap-2 font-label text-label-sm italic text-on-surface">
             <span class="h-1.5 w-1.5 rounded-full bg-primary"></span>
