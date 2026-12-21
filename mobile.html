@@ -483,37 +483,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- J. Contact Section -->
       
-      <!-- Titan Fitness Map -->
-      <section id="location-map" class="max-w-7xl mx-auto px-gutter-lg py-section-lg">
-        <div class="flex flex-col gap-gutter-md">
-          <div class="flex items-center gap-gutter-sm">
-            <span class="w-1 h-5 bg-primary rounded-full" aria-hidden="true"></span>
-            <p class="font-label text-label-lg italic text-on-surface">Find Your Way</p>
-          </div>
-          <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-gutter-sm">
-            <div>
-              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg italic uppercase text-on-surface">Explore the Area</h2>
-              <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs">A general map view of Shebin El-Kom. No exact gym pin or address is marked.</p>
-            </div>
-            <a href="https://www.openstreetmap.org/#map=14/30.5586/31.0090" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-sm text-primary font-label text-label-lg hover:text-on-surface transition-colors">
-              <iconify-icon icon="lucide:map" aria-hidden="true"></iconify-icon>
-              Open full map
-              <iconify-icon icon="lucide:external-link" aria-hidden="true"></iconify-icon>
-            </a>
-          </div>
-          <div class="overflow-hidden rounded-lg border border-outline bg-surface-container shadow-lg">
-            <iframe
-              title="General map view of Shebin El-Kom"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=30.96%2C30.52%2C31.06%2C30.60&amp;layer=mapnik"
-              class="w-full h-[320px] md:h-[420px] border-0"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
-          </div>
-          <p class="font-label text-label-sm text-on-surface-variant">Map data © OpenStreetMap contributors.</p>
-        </div>
-      </section>
+
 
 <section id="contact" class="px-gutter-md flex flex-col gap-gutter-md">
         <h2 data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile italic uppercase text-on-surface">Let&#39;s Get Started</h2>
@@ -539,8 +509,27 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     </main>
 
     <!-- K. Footer -->
-    <footer class="bg-surface-container border-t border-outline px-gutter-md py-gutter-lg flex flex-col items-center gap-gutter-sm text-center">
+    <footer class="bg-surface-container border-t border-outline px-gutter-md py-gutter-lg flex flex-col items-center gap-gutter-lg text-center">
       <span class="font-display text-title-md italic uppercase text-on-surface">TITAN <span class="text-on-primary-container">FITNESS</span></span>
+
+        <div class="w-full md:max-w-sm flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-sm uppercase tracking-wider text-on-surface">Find Us on the Map</h3>
+          <div class="overflow-hidden rounded-lg border border-outline bg-surface-container">
+            <iframe
+              title="General map view of Shebin El-Kom"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=30.96%2C30.52%2C31.06%2C30.60&amp;layer=mapnik"
+              class="w-full h-40 border-0"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <a href="https://www.openstreetmap.org/#map=14/30.5586/31.0090" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs text-primary font-label text-label-sm hover:text-on-surface">
+            <iconify-icon icon="lucide:map" aria-hidden="true"></iconify-icon>
+            Open full map
+            <iconify-icon icon="lucide:external-link" aria-hidden="true"></iconify-icon>
+          </a>
+        </div>
       <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">© 2026 Titan Fitness. All rights reserved.</p>
       <p data-design-text-token="label-sm" class="font-label text-label-sm italic text-on-surface">Train Harder. Live <span class="text-on-primary-container">Better.</span></p>
     </footer>
